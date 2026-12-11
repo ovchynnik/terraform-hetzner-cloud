@@ -1,0 +1,6 @@
+server_name = "demo-jira"
+location = "REPLACE_WITH_LOCATION"
+server_type = "REPLACE_WITH_SERVER_TYPE"
+allowed_source_ips = ["192.0.2.10/32"]
+deployment_ssh_public_key = "REPLACE_WITH_PUBLIC_KEY"
+volume_size = 200

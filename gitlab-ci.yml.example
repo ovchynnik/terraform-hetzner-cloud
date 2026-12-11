@@ -1,0 +1,5 @@
+# Copy to .gitlab-ci.yml only after configuring a trusted template project.
+include:
+  - project: 'YOUR_GROUP/terraform-ci-cd'
+    file: '/tf-pipeline.yml'
+    ref: 'REPLACE_WITH_COMMIT_SHA'
